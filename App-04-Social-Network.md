@@ -30,16 +30,29 @@ The user can:-
 *to be inserted by the student*
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+<img width="747" alt="Diagram" src="https://user-images.githubusercontent.com/91599001/162209172-36ee6e0f-e393-49df-a74e-c04fa167efc7.png">
+
 ## Testing (18 marks)
 *Just add a screen shot of the 9 features listed*
+<img width="682" alt="test 1" src="https://user-images.githubusercontent.com/91599001/162209243-aad35f68-5f7b-4459-ab60-531e514e64d8.png">
+<img width="674" alt="test 2" src="https://user-images.githubusercontent.com/91599001/162209266-2c844371-c1de-4503-a448-7e47cfc5115b.png">
+<img width="679" alt="test 3" src="https://user-images.githubusercontent.com/91599001/162209262-7572c5e9-9afd-4f90-93fb-b29bb7f22876.png">
+<img width="675" alt="test 4" src="https://user-images.githubusercontent.com/91599001/162209260-55234053-d4fc-4a5b-9927-83e1e0b8389e.png">
+<img width="674" alt="test 5" src="https://user-images.githubusercontent.com/91599001/162209257-6b9bcde6-4ed1-4d3c-9f52-fca8c424def9.png">
+<img width="677" alt="test 6" src="https://user-images.githubusercontent.com/91599001/162209254-812f186e-382c-4a39-8d5d-bd928b8c6c9b.png">
+<img width="671" alt="test 8" src="https://user-images.githubusercontent.com/91599001/162209246-75877c37-cbf3-42d2-80c3-ea76dd323900.png">
+<img width="674" alt="test 7" src="https://user-images.githubusercontent.com/91599001/162209248-11b4b568-6759-4d4f-9a9d-ba31eae76200.png">
+<img width="671" alt="test 8" src="https://user-images.githubusercontent.com/91599001/162209246-75877c37-cbf3-42d2-80c3-ea76dd323900.png">
+
+
+
 ### Black Box Testing
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. I have added an option to add a new user to start
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+2. A search option to check all the author
+3. I have added new classes 
+4. A integrated option to do all the functions at once
+5. Create a post reactions like Happy or sad 
 
