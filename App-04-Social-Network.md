@@ -40,7 +40,6 @@ The user can:-
 <img width="675" alt="test 4" src="https://user-images.githubusercontent.com/91599001/162209260-55234053-d4fc-4a5b-9927-83e1e0b8389e.png">
 <img width="674" alt="test 5" src="https://user-images.githubusercontent.com/91599001/162209257-6b9bcde6-4ed1-4d3c-9f52-fca8c424def9.png">
 <img width="677" alt="test 6" src="https://user-images.githubusercontent.com/91599001/162209254-812f186e-382c-4a39-8d5d-bd928b8c6c9b.png">
-<img width="671" alt="test 8" src="https://user-images.githubusercontent.com/91599001/162209246-75877c37-cbf3-42d2-80c3-ea76dd323900.png">
 <img width="674" alt="test 7" src="https://user-images.githubusercontent.com/91599001/162209248-11b4b568-6759-4d4f-9a9d-ba31eae76200.png">
 <img width="671" alt="test 8" src="https://user-images.githubusercontent.com/91599001/162209246-75877c37-cbf3-42d2-80c3-ea76dd323900.png">
 
