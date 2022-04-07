@@ -27,7 +27,8 @@ The user can:-
 10. Save posts in a database
 ## Design
 ### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
+<img width="624" alt="Class diagram" src="https://user-images.githubusercontent.com/91599001/162212523-10ba4f83-8d7d-4753-be7b-620085db0d80.png">
+
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
 <img width="747" alt="Diagram" src="https://user-images.githubusercontent.com/91599001/162209172-36ee6e0f-e393-49df-a74e-c04fa167efc7.png">
